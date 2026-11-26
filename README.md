@@ -10,9 +10,13 @@ A project by **[Global Innovation Gathering (GIG)](https://globalinnovationgathe
 
 - Please use [this form](https://cloud.globalinnovationgathering.org/apps/forms/s/3witbBDWjjwPQ5DD6bLosmDj) to inform us if you want to participate.
 
-## Next information session:
+## Info Session Recording & Materials
 
-November 25th, 15h CET. Please see this [calendar invite](info-session/20261125-invite.ics).
+The public info session took place on **25 November 2026**. You can access:
+* **Video Recording:** [Internet Archive](https://archive.org/details/mlra-info-session)
+* **Presentation Slides (PDF):** [`20261125 MLRA Info Session.pptx.pdf`](info-session/20261125%20MLRA%20Info%20Session.pptx.pdf)
+* **Session Summary & Notes:** [`info-session/`](info-session/) (or read [`20261125-info-session-summary.md`](info-session/20261125-info-session-summary.md))
+* **Participate:** Sign up for the co-design working group via the [Participation Form](https://cloud.globalinnovationgathering.org/apps/forms/s/3witbBDWjjwPQ5DD6bLosmDj).
 
 ---
 
@@ -35,7 +39,7 @@ The course will be hosted as the flagship module of the **Inclusive Circularity*
 * **[`curriculum/`](curriculum/):** Didactic architecture, core learning pathways, and modular unit outlines for the MLRA course.
 * **[`workshops/`](workshops/):** Co-design workshop plans, session agendas, and participatory working group documentation.
 * **[`comms/`](comms/):** Communications campaigns, Instagram carousel cards (1080×1350), ready-to-post captions, and brand assets.
-* **[`info-session/`](info-session/):** Materials, slides, and calendar invites for info sessions (Kickoff 29 Oct 2026, Open Info Session 25 Nov 2026).
+* **[`info-session/`](info-session/):** Materials, slides, session summaries, and recordings for info sessions (Kickoff 29 Oct 2026, Open Info Session 25 Nov 2026).
 * **[`resources/`](resources/):** Open Educational Resources (OER), diagnostic guides, teardown triage templates, and reference publications.
 
 ---
@@ -55,7 +59,7 @@ The course will be hosted as the flagship module of the **Inclusive Circularity*
 
 ## 🤝 Get Involved
 
-* **First Open Info Session (25 Nov 2026):** Join our live online kickoff session on **Wednesday, 25 November 2026** at 15:00–16:30 CET / 14:00–15:30 UTC / 11:00–12:30 BRT. Full connection details and calendar invite are in [`info-session/`](info-session/).
+* **Open Info Session (25 Nov 2026):** Missed the live session? Watch the [video recording on Internet Archive](https://archive.org/details/mlra-info-session) and review the [slides and session summary](info-session/).
 * **Participatory Working Group:** If you are a maker, repairer, educator, or circularity practitioner, sign up via the [Participation Form](https://cloud.globalinnovationgathering.org/apps/forms/s/3witbBDWjjwPQ5DD6bLosmDj).
 * **Social Media Campaign:** Grab the 5-card Instagram carousel and captions in [`comms/`](comms/).
 * **Community Forum:** Follow and join the ongoing conversation on the [GIG Community Forum (wearegig.org)](https://wearegig.org).
